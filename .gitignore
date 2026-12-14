@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- 本地开发用文档，不进仓库 ----
+docs/
+Agent求职*.md
+*技术选型*.md
+*面试*.md
+.idea/
